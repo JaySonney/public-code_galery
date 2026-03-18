@@ -1,0 +1,25 @@
+@media screen and (max-width: 76.8rem) {
+   
+    .header {
+        align-items: center;
+        justify-content: center;
+        padding: 7rem;
+    }
+    
+   .showcase {
+        padding: 2.5rem;
+   }
+
+   .showcase__image-container {
+     grid-template-columns: repeat(2, 1fr);
+     
+ }
+   .menu {
+    display: none;
+   } 
+   
+   .body__menu-float {
+        display: flex;
+   }
+   
+}

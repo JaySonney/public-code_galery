@@ -1,0 +1,203 @@
+:root {
+    --black-default: #0f171e;
+    --black-secondary: #000000;
+    --black-opaque: 60,60,60;
+    
+    --green-default: #52B788;
+
+    --white-default: #ffffff;
+
+}
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    color: var(--white-default);
+    background-color: var(--black-default);
+    font-size: 1.6rem;
+    
+      
+}
+
+.standard-interactive-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    
+    
+    column-gap: .5rem;
+    
+    
+    padding: .5rem 1.5rem;
+    background-color: var(--green-default);
+    color: var(--white-default);
+    border: none;
+    
+    cursor: pointer;
+}
+
+.btn-menu {
+
+    font-size: 1.6rem;
+    transition: all 1s ease;
+    border-radius: .7rem;
+    height: 3rem;
+    & svg {
+      width: 2.4rem;
+      height: 2.4rem;
+    }
+  }
+  
+  .btn-menu:hover .btn-caption {
+    transform: translateX(1rem);
+  }
+
+  .btn-menu:hover .btn-whatsapp-contact__wrapper-svg-whatsapp {
+    opacity: 1;
+    transform: translateY(0);
+    position: static;
+  }
+
+.body__lightbox {
+    visibility: hidden;
+    position: fixed;    
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(var(--black-opaque), .7);
+    backdrop-filter: blur(1rem);
+    z-index: 999;
+
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    
+    row-gap: 1rem;
+    padding: 1rem;
+
+    overflow-y: auto;
+    
+  }
+
+.lightbox__top {
+    
+    height: 7rem;
+    width: 100%;
+    
+    text-align: end;
+    
+
+}
+
+.lightbox__close {
+    width: 5rem;
+    height: 5rem;
+    background-color: rgb(var(--black-opaque));
+    color: var(--white-default);
+    cursor: pointer;
+    border: none;
+}
+
+.lightbox__content {
+    width: 100%;
+    height: 55rem;
+    
+}
+
+.lightbox__images-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    
+
+    
+}
+
+.lightbox__wrapper-image {
+    width: 33%;
+    height: 90%;
+    display: flex;
+    flex-flow: column;
+    row-gap: 1.5rem;
+    
+    
+}
+
+.lightbox__image-box {
+    width: 100%;
+    height: 87%; /* divide igualmente o espaço disponível */
+    padding: 1rem;
+    aspect-ratio: 1/1;
+
+    & img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center;
+        
+    }
+}
+
+
+.lightbox__infos {
+    
+    width: 100%;
+    text-align: center;
+}
+
+.lightbox__bottom {
+    display: flex;
+    column-gap: 10rem;
+    width: 100%;
+    
+    justify-content: center;
+    margin-top: .5rem;
+    
+}
+
+.lightbox__button-see, .lightbox__button-download {
+    height: 5rem;
+    border-radius: 1rem;
+    transition: border-radius .7s ease;
+    
+
+    &:hover {
+        border-radius: 0;
+    }
+}
+
+.lightbox__image-download {
+    width: 100%;
+}
+
+.just-visual {
+    pointer-events: none;
+}
+
+.show {
+    display: block;
+}
+
+.hidden {
+    display: none;
+}
+
+.over-flow-hidden {
+    overflow: hidden;
+}

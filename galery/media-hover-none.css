@@ -1,0 +1,36 @@
+@media (hover: none) {
+    .logo {
+      position: relative;
+      & span {
+            transition: none !important;
+            transform: none !important;
+            width: 12rem;
+            position: absolute;
+            bottom: -1rem;
+            left: -1rem;   
+          
+      } 
+  }
+    .showcase__image-wrapper {
+        cursor: pointer;
+        &::before {
+          display: block;
+          
+        }
+        
+        &::after {
+          display: block;
+        }
+      
+        & .showcase__wrapper-btn-image {
+          display: flex;
+        }
+      }
+      
+      .footer__author a::before {
+        transition: none !important;
+        transform: none !important;
+        width: 100%;
+        bottom: -.3rem;
+      }
+}

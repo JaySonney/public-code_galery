@@ -1,0 +1,5 @@
+@media screen and (max-width: 116rem) {
+    .showcase__image-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

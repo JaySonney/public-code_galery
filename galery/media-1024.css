@@ -1,0 +1,22 @@
+@media screen and (max-width: 102.4rem) { 
+    .lightbox__images-container {
+        display: flex;
+        flex-flow: column;
+        justify-content: center;
+        
+        height: 100%;
+        
+    }
+
+    .lightbox__content {
+        width: 100%;
+        height: auto;
+        
+    }
+
+    .lightbox__wrapper-image {
+        width: 60%;
+        
+    }
+
+}

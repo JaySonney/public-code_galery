@@ -1,0 +1,18 @@
+@media (hover: hover) {
+    .showcase__image-wrapper:hover {
+        cursor: pointer;
+        &::before {
+          display: block;
+          
+        }
+        
+        &::after {
+          display: block;
+        }
+      
+        & .showcase__wrapper-btn-image {
+          display: flex;
+        }
+      }
+}
+
